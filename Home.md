@@ -36,7 +36,7 @@
 ```
 
 ```
-<!-- USAGE EXAMPLE:
+USAGE EXAMPLE:
 
 How to call this partial:
 
@@ -48,5 +48,5 @@ Show action:
 <%#= render 'layouts/uploaded_file', param: @user %>
 
 Edit action:
-<%#= render 'layouts/uploaded_file', param: form %> -->
+<%#= render 'layouts/uploaded_file', param: form %>
 ```
