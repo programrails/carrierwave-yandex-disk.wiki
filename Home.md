@@ -35,6 +35,7 @@
 <%# console %>
 ```
 
+```
 <!-- USAGE EXAMPLE:
 
 How to call this partial:
@@ -48,3 +49,4 @@ Show action:
 
 Edit action:
 <%#= render 'layouts/uploaded_file', param: form %> -->
+```
